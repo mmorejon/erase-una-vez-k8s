@@ -12,7 +12,8 @@
       "Bash(kind get clusters)",
       "Bash(ke * ls*)",
       "Bash(ke * --check*)",
-      "Bash(ke * activity * --lang *)"
+      "Bash(ke * activity * --lang *)",
+      "WebFetch(domain:leanpub.com)"
     ],
     "deny": [
       "Bash(kubectl apply:*)",
