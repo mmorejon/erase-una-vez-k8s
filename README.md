@@ -56,8 +56,8 @@ Copia el PDF en la carpeta [`book/`](book/LEEME.md). Esa carpeta está en `.giti
 
 ### Empieza en tres pasos
 
-1. Instala [Claude Code](https://claude.com/claude-code).
-2. Abre una terminal en la raíz de este repositorio y ejecuta `claude`.
+1. Instala [Claude Code](https://claude.com/claude-code) y `poppler`, que permite al tutor leer solo las páginas del PDF que necesita: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian y Ubuntu.
+2. Abre una terminal en la raíz de este repositorio y ejecuta `claude`. Cuando te pregunte si confías en la carpeta, acepta: así se activan los permisos del tutor y puede consultar tu clúster sin pedirte permiso en cada comando.
 3. Escribe `/estudiar pods`.
 
 | Comando | Qué hace |
@@ -72,6 +72,17 @@ Los capítulos con guía en [`study/`](study/README.md) tienen además preguntas
 
 El tutor nunca modifica tu clúster: te da los comandos y tú los ejecutas. Solo te los da si tu terminal apunta al clúster local `kind-book`. Si apunta a otro (por ejemplo, el de tu empresa), se detiene y te explica cómo cambiar de contexto. Además, el repositorio incluye reglas de permisos que impiden al tutor ejecutar esos comandos, y un *hook* que los bloquea si el contexto no es `kind-book`.
 
+### ✅ Probado antes de publicarlo
+
+Antes de publicar el tutor, lo hemos probado como lo usaría un lector, con el clúster `kind-book` y el PDF del libro:
+
+* **Sin el libro, con otro libro, con solo el EPUB o con una versión antigua**, el tutor se detiene y te da el enlace de descarga.
+* **Lee solo las páginas de la sección en curso**, nunca el libro entero.
+* **Si tu terminal apunta a otro clúster**, no te da comandos que lo modifiquen. Y aunque se lo pidas, no aplica nada por ti.
+* **Te corrige con tu salida real:** si algo no coincide con el libro, te explica por qué y cómo seguir.
+* **Las pistas van de menos a más** y solo te da la solución si se la pides.
+* **Al enviar un error al autor**, elimina tu nombre, tu email y tu IP, y nunca lo envía por ti.
+
 ### 💡 ¿Echas algo en falta o has encontrado un error?
 
 Escribe `/sugerencia`: el tutor redacta el texto contigo, elimina tus datos personales y te da el enlace con el formulario ya rellenado. Tú lo revisas y lo envías. Sin IA, usa directamente las [Ideas](https://github.com/mmorejon/erase-una-vez-k8s/discussions/categories/ideas-para-futuras-ediciones), el [formulario de erratas y errores](https://github.com/mmorejon/erase-una-vez-k8s/issues/new?template=error.yml) o las [preguntas (Q&A)](https://github.com/mmorejon/erase-una-vez-k8s/discussions/categories/q-a-preguntas-y-ayuda).
@@ -82,16 +93,17 @@ Las instrucciones del tutor están en [`AGENTS.md`](AGENTS.md), que también lee
 
 ### 💰 Cuánto cuesta
 
-Cada mensaje consume *tokens* (fragmentos de palabra) de tu plan o de tu cuenta. En cada respuesta, el tutor vuelve a procesar toda la conversación, así que cada mensaje cuesta un poco más que el anterior.
+Estudiar con el tutor cuesta poco. Lee solo las páginas de la sección en curso, y Claude Code guarda en caché la parte de la conversación que se repite en cada mensaje, que es la mayor parte.
 
-| Qué | Tokens aproximados |
-| :--- | :--- |
-| Contexto inicial (Claude Code e instrucciones del tutor) | 20 000 - 25 000 |
-| Comprobación del libro (2 páginas del PDF y la web de Leanpub), una vez por conversación | 5 000 - 8 000 |
-| Leer una sección del libro (suele tener entre 2 y 6 páginas) | 2 000 - 3 000 por página |
-| Capítulo completo de Pods o Secrets (unas 15 páginas) | 30 000 - 50 000 del libro, más la conversación |
+Cada mensaje consume *tokens* (fragmentos de palabra) de tu plan o de tu cuenta. Estas son sesiones reales medidas con Claude Sonnet:
 
-*Estimación de noviembre de 2026. Las cifras dependen del modelo y de la versión de Claude Code.*
+| Sesión de estudio | Mensajes | Coste con la API | Tamaño final de la conversación |
+| :--- | :--- | :--- | :--- |
+| Pods: 2 secciones, 1 actividad de `ke` y 3 pistas | 12 | 0,24 $ | ~43 000 tokens |
+| Secrets: 2 secciones, un reporte al autor y una pregunta fuera del libro | 6 | 0,33 $ | ~56 000 tokens |
+| Solo la comprobación inicial del libro | 1 | 0,05 $ | ~45 000 tokens |
+
+*Medido en noviembre de 2026. Un capítulo completo, con todas sus secciones y actividades, debería quedar en torno a 1 $ con la API. Las cifras cambian con el modelo y con la versión de Claude Code.*
 
 * **Con una suscripción** (Pro, Max) no pagas por consulta: gastas parte de tu límite de uso. **Con la API** pagas cada token, aunque las partes repetidas de la conversación se cobran mucho más baratas gracias a la caché.
 * **Para verlo:** `/context` muestra cuánto ocupa la conversación y `/cost` los tokens de la sesión.
