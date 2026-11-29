@@ -13,6 +13,7 @@
       "Bash(ke * ls*)",
       "Bash(ke * --check*)",
       "Bash(ke * activity * --lang *)",
+      "Bash(pdftotext *)",
       "WebFetch(domain:leanpub.com)"
     ],
     "deny": [

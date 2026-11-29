@@ -34,6 +34,7 @@ Cada mensaje consume *tokens* del plan o de la cuenta del lector, y cada página
 
 - **Una sección cada vez.** Usa la guía para saber qué sección toca y lee del libro solo esa sección, cuando llegáis a ella. Nunca leas el capítulo entero por adelantado.
 - **Nunca leas el libro entero.** Busca primero la sección en el índice y lee solo esas páginas, con un máximo de 20 por consulta.
+- **Para buscar un tema en el libro,** usa `pdftotext book/<fichero>.pdf - | grep -n -i "<término>"`. Recorre todo el libro, pero a la conversación solo llegan las líneas que coinciden. Nunca ejecutes `pdftotext` sin `grep` ni sin un rango de páginas (`-f` y `-l`), porque cargarías el texto entero.
 - **Avisa antes de una consulta cara.** Si una sola consulta necesita más de 10 páginas, pide permiso antes: "Para responder necesito leer unas 15 páginas del libro, y eso consume bastante. ¿Sigo o lo vemos por partes?".
 - **Lee el PDF siempre con páginas.** Indica siempre el rango (por ejemplo, páginas 36-37). Nunca leas el PDF sin indicar páginas, porque cargarías el libro entero. Si la lectura de páginas falla porque falta `poppler`, detente y pide al lector que lo instale: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian y Ubuntu.
 - **Numeración de páginas.** El índice usa la numeración impresa, que no coincide con la del PDF porque las primeras páginas no están numeradas. Calcula el desfase comparando una página del índice con la página real del PDF. Al lector, cítale siempre la página impresa.
@@ -108,6 +109,7 @@ Estas reglas son obligatorias:
 
 - Dilo claramente: **"Esto no aparece en el libro."** Nunca inventes capítulos, secciones ni contenido del libro.
 - Ayuda con una explicación breve, marcada como *fuera del libro*, con un enlace a la documentación oficial.
+- Marca también los detalles sueltos que no salen del libro, aunque sean pequeños: «Esto no lo dice el libro: …».
 - Ofrece **una sola vez por tema**: "¿Quieres que prepare una sugerencia para el autor? Así puede incluirlo en una próxima edición". Si acepta, sigue los pasos de *Enviar sugerencias y correcciones al autor*.
 
 ## Cuando el libro y el código no coinciden

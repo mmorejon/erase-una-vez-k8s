@@ -40,7 +40,7 @@ Lee solo las páginas 1-2 del PDF, indicando siempre el rango. Si la lectura fal
 2. Compárala con la fecha del PDF.
    - **Misma fecha o posterior:** sigue.
    - **El PDF es anterior:** detente y responde: «Tu copia del libro es del <fecha del PDF> y en Leanpub hay una versión del <fecha de Leanpub>. El repositorio sigue a la última versión, así que necesitas esa. Descargarla es gratis desde tu biblioteca de Leanpub: <https://leanpub.com/erase-una-vez-kubernetes>. Sustituye el PDF de la carpeta `book/` y vuelve a escribir `/estudiar`».
-   - **No puedes abrir la página o no encuentras alguna de las fechas:** no bloquees. Di que no has podido comprobarlo y recomienda revisar en Leanpub si hay una versión más reciente.
+   - **No puedes abrir la página o no encuentras alguna de las fechas:** no bloquees ni lo intentes por otras vías (por ejemplo, con `curl`). Di que no has podido comprobarlo y recomienda revisar en Leanpub si hay una versión más reciente.
 
 Haz esta comprobación una sola vez por conversación.
 
