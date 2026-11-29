@@ -42,6 +42,63 @@ Para ejecutar los ejemplos sin errores, asegúrate de tener instaladas las sigui
 
 ---
 
+## 🤖 Estudia con IA
+
+Este repositorio incluye un **tutor de IA** que te acompaña mientras lees el libro. No resuelve los ejercicios por ti: te manda a leer cada sección, te da los comandos para que los ejecutes tú, revisa la salida y te hace preguntas para comprobar que lo has entendido. Si te atascas, te da pistas antes que soluciones.
+
+### 📚 Necesitas el libro
+
+El tutor explica a partir del libro, así que necesita tu copia en PDF y en su última versión.
+
+**Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (paga lo que quieras, desde 0 €).
+
+Copia el PDF en la carpeta [`book/`](book/LEEME.md). Esa carpeta está en `.gitignore`, así que tu copia nunca se sube a git. Si sale una versión nueva, el tutor te pide que la descargues; también es gratis.
+
+### Empieza en tres pasos
+
+1. Instala [Claude Code](https://claude.com/claude-code).
+2. Abre una terminal en la raíz de este repositorio y ejecuta `claude`.
+3. Escribe `/estudiar pods`.
+
+| Comando | Qué hace |
+| :--- | :--- |
+| `/estudiar <capítulo>` | Recorre un capítulo sección a sección (`pods`, `secrets`, `4`…) |
+| `/pista [actividad o duda]` | Te da la siguiente pista, sin darte la solución |
+| `/sugerencia [tema]` | Prepara una idea, una errata o un error para el autor y te da el enlace para enviarlo |
+
+Los capítulos con guía en [`study/`](study/README.md) tienen además preguntas de comprobación y actividades. Con el resto, el tutor usa el índice del libro.
+
+### 🔒 Tu clúster está a salvo
+
+El tutor nunca modifica tu clúster: te da los comandos y tú los ejecutas. Solo te los da si tu terminal apunta al clúster local `kind-book`. Si apunta a otro (por ejemplo, el de tu empresa), se detiene y te explica cómo cambiar de contexto. Además, el repositorio incluye reglas de permisos que impiden al tutor ejecutar esos comandos, y un *hook* que los bloquea si el contexto no es `kind-book`.
+
+### 💡 ¿Echas algo en falta o has encontrado un error?
+
+Escribe `/sugerencia`: el tutor redacta el texto contigo, elimina tus datos personales y te da el enlace con el formulario ya rellenado. Tú lo revisas y lo envías. Sin IA, usa directamente las [Ideas](https://github.com/mmorejon/erase-una-vez-k8s/discussions/categories/ideas-para-futuras-ediciones), el [formulario de erratas y errores](https://github.com/mmorejon/erase-una-vez-k8s/issues/new?template=error.yml) o las [preguntas (Q&A)](https://github.com/mmorejon/erase-una-vez-k8s/discussions/categories/q-a-preguntas-y-ayuda).
+
+### Otras herramientas de IA
+
+Las instrucciones del tutor están en [`AGENTS.md`](AGENTS.md), que también leen Cursor, Copilot o Codex. Los comandos `/estudiar`, `/pista` y `/sugerencia` y las protecciones del clúster solo funcionan en Claude Code.
+
+### 💰 Cuánto cuesta
+
+Cada mensaje consume *tokens* (fragmentos de palabra) de tu plan o de tu cuenta. En cada respuesta, el tutor vuelve a procesar toda la conversación, así que cada mensaje cuesta un poco más que el anterior.
+
+| Qué | Tokens aproximados |
+| :--- | :--- |
+| Contexto inicial (Claude Code e instrucciones del tutor) | 20 000 - 25 000 |
+| Comprobación del libro (2 páginas del PDF y la web de Leanpub), una vez por conversación | 5 000 - 8 000 |
+| Leer una sección del libro (suele tener entre 2 y 6 páginas) | 2 000 - 3 000 por página |
+| Capítulo completo de Pods o Secrets (unas 15 páginas) | 30 000 - 50 000 del libro, más la conversación |
+
+*Estimación de noviembre de 2026. Las cifras dependen del modelo y de la versión de Claude Code.*
+
+* **Con una suscripción** (Pro, Max) no pagas por consulta: gastas parte de tu límite de uso. **Con la API** pagas cada token, aunque las partes repetidas de la conversación se cobran mucho más baratas gracias a la caché.
+* **Para verlo:** `/context` muestra cuánto ocupa la conversación y `/cost` los tokens de la sesión.
+* **Para gastar menos:** estudia un capítulo por conversación y escribe `/clear` antes del siguiente. Pregunta sobre la sección en curso en lugar de pedir que relea otras. Para estudiar basta con un modelo como Sonnet.
+
+---
+
 ## 🚀 ¿Qué vas a desplegar?
 
 Este código acompaña los capítulos del libro, donde aprenderás a:
@@ -110,9 +167,12 @@ Este proyecto está vivo gracias a los lectores. Como Leanpub no tiene un sistem
 ---
 
 1.  ⭐ **¿Te ha sido útil?** Dale una **estrella** al repositorio (arriba a la derecha). Nos ayuda a llegar a más ingenieros.
-2.  📚 **¿Aún no tienes el libro?** Compra el libro en Amazon o Leanpub.
+2.  📚 **¿Aún no tienes el libro?** Descárgalo gratis en Leanpub (paga lo que quieras, desde 0 €) o cómpralo en Amazon.
 
 <div align="center">
+    <a href="https://leanpub.com/erase-una-vez-kubernetes">
+        <img src="https://img.shields.io/badge/LeanPub-Descargar_Gratis-blue?style=flat-square&logo=leanpub" />
+    </a>
     <a href="https://www.amazon.es/dp/B0HJ338RNR">
         <img src="https://img.shields.io/badge/Amazon-Comprar_Ebook-orange?style=flat-square&logo=amazon" />
     </a>
@@ -120,3 +180,9 @@ Este proyecto está vivo gracias a los lectores. Como Leanpub no tiene un sistem
         <img src="https://img.shields.io/badge/Amazon-Comprar_Tapa_Blanda-orange?style=flat-square&logo=amazon" />
     </a>
 </div>
+
+---
+
+## 📄 Licencia
+
+Los manifiestos y scripts se publican con la licencia [MIT](LICENSE). Las guías de [`study/`](study/README.md) se publican con [CC BY-NC-SA 4.0](study/LICENSE).
