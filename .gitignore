@@ -41,3 +41,7 @@ Temporary Items
 # Copia local del libro para el tutor de IA
 book/*
 !book/LEEME.md
+
+# Clave y certificado de prueba del capítulo de Secrets
+secrets/tls.key
+secrets/tls.crt
