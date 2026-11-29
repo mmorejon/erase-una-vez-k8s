@@ -99,11 +99,12 @@ Cada mensaje consume *tokens* (fragmentos de palabra) de tu plan o de tu cuenta.
 
 | Sesión de estudio | Mensajes | Coste con la API | Tamaño final de la conversación |
 | :--- | :--- | :--- | :--- |
+| Capítulo completo de Pods: 8 secciones y la actividad 1 de `ke` | 14 | 0,41 $ | ~57 000 tokens |
 | Pods: 2 secciones, 1 actividad de `ke` y 3 pistas | 12 | 0,24 $ | ~43 000 tokens |
 | Secrets: 2 secciones, un reporte al autor y una pregunta fuera del libro | 6 | 0,33 $ | ~56 000 tokens |
 | Solo la comprobación inicial del libro | 1 | 0,05 $ | ~45 000 tokens |
 
-*Medido en noviembre de 2026. Un capítulo completo, con todas sus secciones y actividades, debería quedar en torno a 1 $ con la API. Las cifras cambian con el modelo y con la versión de Claude Code.*
+*Medido en noviembre de 2026 con Claude Sonnet. Estudiar un capítulo completo cuesta menos de medio dólar con la API: el tutor lee unas 16 páginas del libro y la conversación no pasa de ~60 000 tokens. Las cifras cambian con el modelo y con la versión de Claude Code.*
 
 * **Con una suscripción** (Pro, Max) no pagas por consulta: gastas parte de tu límite de uso. **Con la API** pagas cada token, aunque las partes repetidas de la conversación se cobran mucho más baratas gracias a la caché.
 * **Para verlo:** `/context` muestra cuánto ocupa la conversación y `/cost` los tokens de la sesión.
