@@ -1,6 +1,10 @@
 # Tu copia del libro
 
-Si quieres que el tutor de IA use el libro *Kubernetes: Érase Una Vez* como referencia, copia aquí tu PDF o EPUB.
+El tutor de IA necesita tu copia del libro *Kubernetes: Érase Una Vez*: las explicaciones salen de él. Copia aquí tu PDF.
+
+El tutor solo lee el PDF. Si tienes el EPUB, descarga también el PDF desde tu biblioteca de Leanpub, es gratis.
+
+El tutor compara la fecha de tu PDF con la última versión publicada en Leanpub y solo trabaja con la última. Si hay una más reciente, descárgala (es gratis) y sustituye el fichero de esta carpeta.
 
 1. Descarga el libro en Leanpub: <https://leanpub.com/erase-una-vez-kubernetes>. Puedes pagar lo que quieras, desde 0 €.
 2. Copia el fichero en esta carpeta, por ejemplo `book/erase-una-vez-kubernetes.pdf`.
@@ -8,4 +12,4 @@ Si quieres que el tutor de IA use el libro *Kubernetes: Érase Una Vez* como ref
 
 Esta carpeta está en `.gitignore`: tu copia del libro nunca se sube a git ni se comparte. Solo este fichero forma parte del repositorio.
 
-Sin el libro, el tutor trabaja con las guías de la carpeta `study/`.
+Sin el libro, el tutor no empieza a estudiar. Las guías de `study/` son solo el mapa de cada capítulo.
