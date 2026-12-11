@@ -4,7 +4,7 @@ Mapas de estudio de *Kubernetes: Érase Una Vez*, para usar con el tutor de IA d
 
 **Necesitas el libro.** Cada guía indica qué secciones leer y en qué orden, con qué ficheros practicar, y propone preguntas de comprobación y actividades. Las explicaciones están en el libro.
 
-**Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (paga lo que quieras, desde 0 €). Después copia el PDF en la carpeta [`book/`](../book/LEEME.md).
+**Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (*paga-lo-que-puedas*, desde 0 €). Después copia el PDF en la carpeta [`book/`](../book/LEEME.md).
 
 | Nº | Capítulo | Carpeta | Guía |
 |----|----------|---------|------|

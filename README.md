@@ -50,15 +50,16 @@ Este repositorio incluye un **tutor de IA** que te acompaña mientras lees el li
 
 El tutor explica a partir del libro, así que necesita tu copia en PDF y en su última versión.
 
-**Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (paga lo que quieras, desde 0 €).
+**Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (*paga-lo-que-puedas*, desde 0 €).
 
 Copia el PDF en la carpeta [`book/`](book/LEEME.md). Esa carpeta está en `.gitignore`, así que tu copia nunca se sube a git. Si sale una versión nueva, el tutor te pide que la descargues; también es gratis.
 
-### Empieza en tres pasos
+### Empieza en cuatro pasos
 
 1. Instala [Claude Code](https://claude.com/claude-code) y `poppler`, que permite al tutor leer solo las páginas del PDF que necesita: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian, Ubuntu y Windows con WSL. En Windows, instala Claude Code y trabaja con el repositorio dentro de WSL.
-2. Abre una terminal en la raíz de este repositorio y ejecuta `claude`. Cuando te pregunte si confías en la carpeta, acepta: así se activan los permisos del tutor y puede consultar tu clúster sin pedirte permiso en cada comando.
-3. Escribe `/estudiar pods`.
+2. Copia el PDF del libro en la carpeta [`book/`](book/LEEME.md).
+3. Abre un terminal en la raíz de este repositorio y ejecuta `claude`. Cuando te pregunte si confías en la carpeta, acepta: así se activan los permisos del tutor y puede consultar tu clúster sin pedirte permiso en cada comando.
+4. Escribe `/estudiar pods`.
 
 | Comando | Qué hace |
 | :--- | :--- |
@@ -180,7 +181,7 @@ Este proyecto está vivo gracias a los lectores. Como Leanpub no tiene un sistem
 ---
 
 1.  ⭐ **¿Te ha sido útil?** Dale una **estrella** al repositorio (arriba a la derecha). Nos ayuda a llegar a más ingenieros.
-2.  📚 **¿Aún no tienes el libro?** Descárgalo gratis en Leanpub (paga lo que quieras, desde 0 €) o cómpralo en Amazon.
+2.  📚 **¿Aún no tienes el libro?** Descárgalo gratis en Leanpub (*paga-lo-que-puedas*, desde 0 €) o cómpralo en Amazon.
 
 <div align="center">
     <a href="https://leanpub.com/erase-una-vez-kubernetes">
