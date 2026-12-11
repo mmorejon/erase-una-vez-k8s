@@ -56,7 +56,7 @@ Copia el PDF en la carpeta [`book/`](book/LEEME.md). Esa carpeta está en `.giti
 
 ### Empieza en tres pasos
 
-1. Instala [Claude Code](https://claude.com/claude-code) y `poppler`, que permite al tutor leer solo las páginas del PDF que necesita: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian y Ubuntu.
+1. Instala [Claude Code](https://claude.com/claude-code) y `poppler`, que permite al tutor leer solo las páginas del PDF que necesita: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian, Ubuntu y Windows con WSL. En Windows, instala Claude Code y trabaja con el repositorio dentro de WSL.
 2. Abre una terminal en la raíz de este repositorio y ejecuta `claude`. Cuando te pregunte si confías en la carpeta, acepta: así se activan los permisos del tutor y puede consultar tu clúster sin pedirte permiso en cada comando.
 3. Escribe `/estudiar pods`.
 
