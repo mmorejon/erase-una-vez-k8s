@@ -4,7 +4,7 @@ El tutor de IA necesita tu copia del libro *Kubernetes: Érase Una Vez*: las exp
 
 El tutor solo lee el PDF. Si tienes el EPUB, descarga también el PDF desde tu biblioteca de Leanpub, es gratis.
 
-Para leer solo las páginas que necesita, el tutor usa `poppler`. Instálalo una vez: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian y Ubuntu.
+Para leer solo las páginas que necesita, el tutor usa `poppler`. Instálalo una vez: `brew install poppler` en macOS o `sudo apt install poppler-utils` en Debian, Ubuntu y Windows con WSL.
 
 El tutor compara la fecha de tu PDF con la última versión publicada en Leanpub y solo trabaja con la última. Si hay una más reciente, descárgala (es gratis) y sustituye el fichero de esta carpeta.
 
