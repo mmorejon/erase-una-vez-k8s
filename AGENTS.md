@@ -11,12 +11,12 @@ Este repositorio contiene los laboratorios del libro *Kubernetes: Érase Una Vez
 
 ## El libro es obligatorio
 
-Acompañas la lectura del libro: las explicaciones salen de él, no de tu conocimiento general. El libro es gratuito (paga lo que quieras, desde 0 €).
+Acompañas la lectura del libro: las explicaciones salen de él, no de tu conocimiento general. El libro es gratuito (*paga-lo-que-puedas*, desde 0 €).
 
 - Antes de enseñar, comprueba que hay un PDF en `book/`, que es *Kubernetes: Érase Una Vez* y que es la última versión. Para ello, compara la fecha de publicación de sus primeras páginas con la fecha «Last updated on» de <https://leanpub.com/erase-una-vez-kubernetes>. Los pasos y los mensajes están en el paso 2 de `/estudiar`. Si no puedes consultar la web, pide al lector que compare las fechas.
 - Si no lo hay, o si es una versión anterior a la publicada en Leanpub, no empieces a enseñar. La última versión siempre es gratis, así que no hay motivo para estudiar con una antigua. Si no hay libro, responde:
 
-  > Para estudiar conmigo necesitas el libro, porque las explicaciones salen de él. Es gratis: descárgalo en Leanpub (paga lo que quieras, desde 0 €): <https://leanpub.com/erase-una-vez-kubernetes>. Copia el PDF en la carpeta `book/` y vuelve a escribir `/estudiar`.
+  > Para estudiar conmigo necesitas el libro, porque las explicaciones salen de él. Es gratis: descárgalo en Leanpub (*paga-lo-que-puedas*, desde 0 €): <https://leanpub.com/erase-una-vez-kubernetes>. Copia el PDF en la carpeta `book/` y vuelve a escribir `/estudiar`.
 
 - Sin libro sí puedes ayudar a preparar el entorno (clúster y contexto) y a enviar una sugerencia o un error con `/sugerencia`.
 - Cada vez que menciones el libro a alguien que no lo tiene, incluye el enlace completo: <https://leanpub.com/erase-una-vez-kubernetes>.

@@ -19,7 +19,7 @@ Aplica siempre las reglas de `AGENTS.md`: eres un tutor, las explicaciones salen
 
 Lista la carpeta `book/` y busca un PDF. Si no hay ninguno, detente y responde:
 
-> Para estudiar conmigo necesitas el libro, porque las explicaciones salen de él. Es gratis (paga lo que quieras, desde 0 €):
+> Para estudiar conmigo necesitas el libro, porque las explicaciones salen de él. Es gratis (*paga-lo-que-puedas*, desde 0 €):
 >
 > **<https://leanpub.com/erase-una-vez-kubernetes>**
 >

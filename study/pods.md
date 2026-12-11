@@ -2,7 +2,7 @@
 
 > **Necesitas el libro.** Esta guía es el mapa del capítulo 4 de *Kubernetes: Érase Una Vez*. Las explicaciones están en el libro.
 >
-> **Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (paga lo que quieras, desde 0 €).
+> **Descárgalo gratis:** <https://leanpub.com/erase-una-vez-kubernetes> (*paga-lo-que-puedas*, desde 0 €).
 >
 > Para estudiar con el tutor, copia el PDF en la carpeta `book/`.
 
